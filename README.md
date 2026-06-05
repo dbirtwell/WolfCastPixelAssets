@@ -7,6 +7,10 @@ A browser-playable Wolfenstein-style FPS demo using pure JavaScript and Canvas 2
 - The original [PROMPTS.md](/home/dbirtwell/Dave_dev_copilot_2/wolf_free_assets_from_prompt/PROMPTS.md) prompt document was generated using Anthropic's Claude AI.
 - This actual Wolf-Caster project was created using GitHub Copilot Pro, with [PROMPTS.md](/home/dbirtwell/Dave_dev_copilot_2/wolf_free_assets_from_prompt/PROMPTS.md) used as the implementation guide and starting specification.
 
+## Tags
+
+JavaScript, Raycasting, Wolfenstein-like, Browser Game, AI-generated, GitHub Copilot Pro, Canvas 2D
+
 ## Features
 
 - Classic raycasting wall renderer using DDA grid stepping
@@ -135,3 +139,11 @@ Suggested GitHub setup:
 The repository also includes a `.gitignore` for Python cache files, virtual environments, and editor noise.
 
 See `ASSET_SOURCES.md` for free GitHub sprite sources and replacement instructions.
+
+## License
+
+Wolf-Caster is released under the MIT License.
+
+That means you may use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software, provided the license notice is included.
+
+The software is provided **as is**, without warranty of any kind. The author and contributors are not responsible for data loss, damages, or any other claims arising from use of this project.

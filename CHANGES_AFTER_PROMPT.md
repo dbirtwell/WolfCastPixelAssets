@@ -183,3 +183,13 @@ This is functionally equivalent to how floor tiles are textured in the renderer 
 - `getActiveTexture(kind)` returns from the active set (falls back to placeholder if external not loaded).
 - `T` key calls `setAssetModeLabel()` and toggles `activeTextures`.
 - HUD shows current mode: `PLACEHOLDER` or `EXTERNAL`.
+
+---
+
+## 14. MIT License
+
+**Request:** Add an MIT-style license note that makes the project usable as-is and states that the author is not responsible for data loss or other damages.
+
+**Changes:**
+- Added a top-level `LICENSE` file containing the MIT License text.
+- Updated `README.md` with a license section stating that Wolf-Caster is provided **as is**, without warranty, and that the author and contributors are not responsible for data loss, damages, or other claims arising from use of the project.
