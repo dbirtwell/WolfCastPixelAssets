@@ -1,0 +1,147 @@
+:root {
+  --bg-0: #16110d;
+  --bg-1: #2b2118;
+  --line: #c7a179;
+  --line-dim: #765a40;
+  --text: #e7d0b4;
+  --warn: #d6a86d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background:
+    radial-gradient(1000px 550px at 50% -150px, #5a4935 0%, transparent 70%),
+    linear-gradient(140deg, var(--bg-1), var(--bg-0) 70%);
+  color: var(--text);
+  font-family: "Courier New", Courier, monospace;
+}
+
+.start-wrap {
+  padding: 20px;
+}
+
+.start-card {
+  width: min(92vw, 720px);
+  border: 2px solid var(--line-dim);
+  background: #1f1711ea;
+  box-shadow:
+    0 0 0 1px #31241a inset,
+    0 0 30px #6d533933;
+  padding: 22px;
+  text-align: center;
+}
+
+.start-card h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 6vw, 52px);
+  letter-spacing: 2px;
+  color: #f0d9be;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  color: #d8bfa2;
+  font-size: clamp(14px, 2.5vw, 22px);
+}
+
+.start-help {
+  border: 1px solid #604b38;
+  background: #18110bc9;
+  padding: 10px;
+  line-height: 1.55;
+  color: #cdb295;
+}
+
+.start-btn {
+  display: inline-block;
+  margin-top: 16px;
+  text-decoration: none;
+  color: #2b1f14;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(180deg, #ddb992, #b88c63);
+  border: 1px solid #8f6b4a;
+  padding: 10px 18px;
+}
+
+.start-btn:hover {
+  filter: brightness(1.08);
+}
+
+#wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#game {
+  width: min(100vw, 1280px);
+  height: min(100vh, 720px);
+  image-rendering: pixelated;
+  border: 2px solid var(--line-dim);
+  box-shadow:
+    0 0 0 1px #302219 inset,
+    0 0 24px #6d533950,
+    0 0 52px #6f55312e;
+  background: #000;
+}
+
+#hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  text-shadow: 0 0 10px #6f523855;
+}
+
+.panel {
+  border: 1px solid #7a5f45;
+  background: #1a120ccb;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.panel.right {
+  text-align: right;
+  color: #e0c8ab;
+}
+
+#centerMessage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #b08660;
+  background: #1a120be0;
+  padding: 10px 14px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #9b7653;
+  color: var(--text);
+  cursor: pointer;
+}
+
+#centerMessage:hover {
+  filter: brightness(1.08);
+}
+
+#centerMessage:focus-visible {
+  outline: 2px solid #d5b28d;
+  outline-offset: 2px;
+}
+
+.hidden {
+  display: none;
+}

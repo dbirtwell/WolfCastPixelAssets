@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf-Caster - Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="540" tabindex="0"></canvas>
+    <div id="hud">
+      <div class="panel left">
+        <div>HP <span id="hp">100</span></div>
+        <div>AMMO <span id="ammo">30</span></div>
+        <div>ENEMIES <span id="enemies">0</span></div>
+      </div>
+      <div class="panel right">
+        <div>MOUSE LOOK: CLICK TO LOCK</div>
+        <div>MOVE: WASD / ARROWS</div>
+        <div>FIRE: LEFT CLICK / ENTER</div>
+        <div>USE DOOR: SPACE</div>
+        <div>MAP: M</div>
+        <div>ASSETS: <span id="assetMode">PLACEHOLDER</span> (T)</div>
+      </div>
+    </div>
+    <button id="centerMessage" type="button">Click to Start</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
