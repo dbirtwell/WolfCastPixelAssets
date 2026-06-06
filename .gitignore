@@ -4,4 +4,5 @@ __pycache__/
 .DS_Store
 .vscode/
 .qodo/
+/asset_replacements/
 

@@ -74,6 +74,262 @@ body {
   filter: brightness(1.08);
 }
 
+.start-actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.enemy-preview-app {
+  width: min(94vw, 860px);
+}
+
+.viewport-wrap {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.viewport-preview {
+  width: 192px;
+  height: 192px;
+}
+
+.anim-controls {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.anim-controls .start-btn {
+  margin-top: 0;
+}
+
+.tile-inline-edit {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tile-inline-edit label {
+  color: #d9be9f;
+  font-size: 13px;
+}
+
+.tile-inline-edit input {
+  min-width: 200px;
+  border: 1px solid #856244;
+  background: #0f0b08;
+  color: #ebd7bf;
+  padding: 6px 8px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.tile-inline-edit .start-btn {
+  margin-top: 0;
+  padding: 7px 12px;
+}
+
+.fps-label,
+.fps-value {
+  color: #d9be9f;
+  font-size: 13px;
+}
+
+#enemyAnimFps {
+  width: 140px;
+}
+
+.top-back-wrap {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 8px;
+}
+
+.top-back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #2b1f14;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  background: linear-gradient(180deg, #efc89c, #c79664);
+  border: 1px solid #8f6b4a;
+  padding: 7px 12px;
+  box-shadow: 0 0 0 1px #3a2a1d inset;
+}
+
+.top-back-link:hover {
+  filter: brightness(1.08);
+}
+
+.start-btn.secondary {
+  color: #ebd7bf;
+  background: linear-gradient(180deg, #4b3929, #2f241b);
+  border: 1px solid #8d6d4e;
+  cursor: pointer;
+}
+
+.tile-modal {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 4, 3, 0.72);
+  display: grid;
+  place-items: center;
+  z-index: 5;
+}
+
+.tile-modal-card {
+  width: min(92vw, 680px);
+  max-height: min(86vh, 760px);
+  overflow: auto;
+  border: 1px solid #8f6b4a;
+  background: #1b130cef;
+  box-shadow:
+    0 0 0 1px #302219 inset,
+    0 0 34px #67482952;
+  padding: 14px;
+  text-align: left;
+}
+
+.tile-modal-card h2 {
+  margin: 0 0 6px;
+  color: #f0d9be;
+  letter-spacing: 1px;
+}
+
+.tile-note {
+  margin: 0 0 12px;
+  color: #d2b89b;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.tile-row {
+  border: 1px solid #654a33;
+  background: #17100ac7;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.tile-row-title {
+  color: #f0d9be;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tile-row-detail {
+  margin-top: 6px;
+  color: #dec8ae;
+  font-size: 13px;
+}
+
+.tile-row-note {
+  margin-top: 7px;
+  color: #cdb295;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.tile-picker {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tile-nav {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #856244;
+  background: linear-gradient(180deg, #4e3c2a, #34271d);
+  color: #ecd8bf;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.tile-preview {
+  width: 128px;
+  height: 128px;
+  image-rendering: pixelated;
+  border: 2px solid #7b5d42;
+  background: #070504;
+  cursor: pointer;
+}
+
+.tile-preview.active,
+.tile-preview:focus-visible {
+  outline: 2px solid #ddb992;
+  outline-offset: 2px;
+}
+
+.tile-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.confirm-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  display: grid;
+  place-items: center;
+  background: rgba(7, 5, 4, 0.68);
+}
+
+.confirm-card {
+  width: min(90vw, 420px);
+  border: 1px solid #8f6b4a;
+  background: #1b130cef;
+  box-shadow:
+    0 0 0 1px #302219 inset,
+    0 0 26px #5f432952;
+  padding: 16px;
+  text-align: center;
+}
+
+.confirm-card h2 {
+  margin: 0;
+  color: #f0d9be;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.confirm-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.confirm-actions .start-btn {
+  margin-top: 0;
+}
+
+.confirm-actions .start-btn.selected,
+.confirm-actions .start-btn:focus-visible {
+  outline: 2px solid #ddb992;
+  outline-offset: 2px;
+  filter: brightness(1.08);
+}
+
+@media (max-width: 640px) {
+  .tile-picker {
+    justify-content: center;
+  }
+
+  .tile-actions {
+    justify-content: center;
+  }
+}
+
 #wrap {
   width: 100%;
   height: 100%;

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf-Caster - Enemy Animation Preview</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wrap" class="start-wrap">
+    <main class="start-card enemy-preview-app" aria-label="Enemy Animation Preview">
+      <div class="top-back-wrap">
+        <a class="top-back-link" href="index.html" aria-label="Back to main menu">&#8592; Back to Main Menu</a>
+      </div>
+      <h1>ENEMY ANIMATION PREVIEW</h1>
+      <p class="subtitle">Choose a beginning and ending sprite frame.</p>
+
+      <div class="tile-row">
+        <div class="tile-row-title">1) Select Beginning Sprite</div>
+        <div class="tile-row-detail">Saved: <span id="enemyAnimStartSaved">sprite_r09_c12.png</span></div>
+        <div class="tile-inline-edit">
+          <label for="enemyAnimStartInput">Filename:</label>
+          <input
+            id="enemyAnimStartInput"
+            type="text"
+            value="sprite_r09_c12.png"
+            placeholder="sprite_r09_c12.png"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="enemyAnimStartApply" class="start-btn secondary" type="button">Apply</button>
+        </div>
+        <div class="tile-picker" role="group" aria-label="Beginning sprite picker">
+          <button id="enemyAnimStartPrev" type="button" class="tile-nav" aria-label="Previous beginning sprite">&larr;</button>
+          <img
+            id="enemyAnimStartPreview"
+            class="tile-preview"
+            src="assets/extracted_asset/sprite_r09_c12.png"
+            alt="Beginning sprite preview"
+            tabindex="0"
+          />
+          <button id="enemyAnimStartNext" type="button" class="tile-nav" aria-label="Next beginning sprite">&rarr;</button>
+        </div>
+        <div id="enemyAnimStartName" class="tile-row-note">sprite_r09_c12.png</div>
+      </div>
+
+      <div class="tile-row">
+        <div class="tile-row-title">2) Select Ending Sprite</div>
+        <div class="tile-row-detail">Saved: <span id="enemyAnimEndSaved">sprite_r42_c02.png</span></div>
+        <div class="tile-inline-edit">
+          <label for="enemyAnimEndInput">Filename:</label>
+          <input
+            id="enemyAnimEndInput"
+            type="text"
+            value="sprite_r42_c02.png"
+            placeholder="sprite_r42_c02.png"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="enemyAnimEndApply" class="start-btn secondary" type="button">Apply</button>
+        </div>
+        <div class="tile-picker" role="group" aria-label="Ending sprite picker">
+          <button id="enemyAnimEndPrev" type="button" class="tile-nav" aria-label="Previous ending sprite">&larr;</button>
+          <img
+            id="enemyAnimEndPreview"
+            class="tile-preview"
+            src="assets/extracted_asset/sprite_r42_c02.png"
+            alt="Ending sprite preview"
+            tabindex="0"
+          />
+          <button id="enemyAnimEndNext" type="button" class="tile-nav" aria-label="Next ending sprite">&rarr;</button>
+        </div>
+        <div id="enemyAnimEndName" class="tile-row-note">sprite_r42_c02.png</div>
+      </div>
+
+      <div id="enemyAnimStatus" class="tile-note">
+        Click a preview to focus it, use left/right arrows to scroll, then press Enter to save.
+      </div>
+
+      <div class="tile-row">
+        <div class="tile-row-title">3) Viewport</div>
+        <div class="tile-row-detail">Plays every frame from selected beginning sprite to selected ending sprite in an endless loop.</div>
+        <div class="viewport-wrap" role="group" aria-label="Enemy animation viewport">
+          <img
+            id="enemyAnimViewport"
+            class="tile-preview viewport-preview"
+            src="assets/extracted_asset/sprite_r09_c12.png"
+            alt="Enemy animation viewport"
+          />
+        </div>
+        <div class="anim-controls">
+          <button id="enemyAnimStartBtn" class="start-btn" type="button">Start</button>
+          <button id="enemyAnimStopBtn" class="start-btn secondary" type="button">Stop</button>
+          <label for="enemyAnimFps" class="fps-label">FPS</label>
+          <input id="enemyAnimFps" type="range" min="1" max="24" step="1" value="8" />
+          <span id="enemyAnimFpsValue" class="fps-value">8</span>
+        </div>
+      </div>
+
+      <div class="start-actions">
+        <a class="start-btn secondary" href="index.html">Back to Main Menu</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="select_extracted_sprites.js"></script>
+  <script src="enemy_animation_input.js"></script>
+</body>
+</html>

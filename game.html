@@ -21,11 +21,28 @@
         <div>FIRE: LEFT CLICK / ENTER</div>
         <div>USE DOOR: SPACE</div>
         <div>MAP: M</div>
-        <div>ASSETS: <span id="assetMode">PLACEHOLDER</span> (T)</div>
+        <div>ASSETS: PNG</div>
       </div>
     </div>
     <button id="centerMessage" type="button">Click to Start</button>
+
+    <section
+      id="escMenuModal"
+      class="confirm-modal hidden"
+      aria-hidden="true"
+      aria-label="Return to main menu"
+    >
+      <div class="confirm-card">
+        <h2>Go Back to Main Menu</h2>
+        <div class="confirm-actions">
+          <button id="escMenuYes" class="start-btn" type="button">Yes</button>
+          <button id="escMenuNo" class="start-btn secondary" type="button">No</button>
+        </div>
+      </div>
+    </section>
   </div>
+  <script src="select_extracted_sprites.js"></script>
+  <script src="input.js"></script>
   <script src="game.js"></script>
 </body>
 </html>

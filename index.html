@@ -17,10 +17,75 @@
         <div>LEFT CLICK / ENTER: FIRE</div>
         <div>SPACE: USE DOOR</div>
         <div>M: MAP</div>
-        <div>T: TOGGLE EXTERNAL ASSETS</div>
       </div>
-      <a class="start-btn" href="game.html" autofocus>START</a>
+
+      <div class="start-actions" role="group" aria-label="Start actions">
+        <a class="start-btn" href="game.html" autofocus>START</a>
+        <button
+          id="openTileSelector"
+          class="start-btn secondary"
+          type="button"
+          aria-expanded="false"
+          aria-controls="tileSelectorModal"
+        >
+          Select New Tiles
+        </button>
+        <a class="start-btn secondary" href="preview_enemy_animation.html">Preview Enemy Animation</a>
+      </div>
     </main>
+
+    <section
+      id="tileSelectorModal"
+      class="tile-modal hidden"
+      aria-hidden="true"
+      aria-label="Sprite selector"
+    >
+      <div class="tile-modal-card">
+        <h2>Asset Selector</h2>
+        <p class="tile-note">
+          Saved choices persist when the game runs. Defaults remain unchanged unless you save a new selection.
+        </p>
+
+        <div class="tile-row">
+          <div class="tile-row-title">Weapon</div>
+          <div class="tile-row-detail">Current: <span id="weaponCurrentSaved">player_pistol.png</span></div>
+          <div class="tile-row-note">Visual picker coming soon.</div>
+        </div>
+
+        <div class="tile-row">
+          <div class="tile-row-title">Enemy</div>
+          <div class="tile-row-detail">Current: <span id="enemyCurrentSaved">enemy.png</span></div>
+          <div class="tile-row-note">Visual picker coming soon.</div>
+        </div>
+
+        <div class="tile-row">
+          <div class="tile-row-title">Wall (active now)</div>
+          <div class="tile-row-detail">Saved: <span id="wallCurrentSaved">wall.png</span></div>
+          <div class="tile-picker" role="group" aria-label="Wall sprite picker">
+            <button id="wallSpritePrev" type="button" class="tile-nav" aria-label="Previous wall sprite">&larr;</button>
+            <img
+              id="wallSpritePreview"
+              class="tile-preview"
+              src="assets/wall.png"
+              alt="Current wall sprite preview"
+              tabindex="0"
+            />
+            <button id="wallSpriteNext" type="button" class="tile-nav" aria-label="Next wall sprite">&rarr;</button>
+          </div>
+          <div id="wallSpriteName" class="tile-row-note">wall.png</div>
+          <div id="wallFocusStatus" class="tile-row-note">
+            Click the wall preview, use left/right to scroll, and press Enter to save.
+          </div>
+        </div>
+
+        <div class="tile-actions">
+          <button id="closeTileSelector" class="start-btn secondary" type="button">Close</button>
+        </div>
+      </div>
+    </section>
   </div>
+
+  <script src="select_extracted_sprites.js"></script>
+  <script src="start_input.js"></script>
 </body>
 </html>
